@@ -62,10 +62,10 @@ circ.calculate_area()
 ```
 
 ## Sample Output
-
+```py
 Area of Rectangle: 50
 Area of Circle: 153.94
-
+```
 ## Result
 
 Thus, the Python program implementing an abstract class Shape with an abstract method calculate_area() in subclasses Rectangle and Circle was written, executed, and verified successfully.
